@@ -5,4 +5,5 @@ Interactive code examples and demonstrations of React.js, Next.js and Python in 
 ## D3.js Educational Examples
 - [Chapter 3:  D3.js on ObservableHQ](Chapter3.md)
 - [Chapter 4:  D3.js on ObservableHQ](Chapter4.md)
+- [Chapter 5:  D3.js on ObservableHQ](Chapter5.md)
 
