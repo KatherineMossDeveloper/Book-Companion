@@ -11,4 +11,4 @@
 - [Entropy. Ver. 2.](https://observablehq.com/d/a10558d7f08cb38c)
 - [Entropy. Ver. 3.](https://observablehq.com/d/dd704b2f087ffea3)
 
-[Return to Book Companion](../README.md)
+[Return to Book Companion](README.md)
