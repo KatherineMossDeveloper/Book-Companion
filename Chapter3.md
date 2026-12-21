@@ -11,4 +11,4 @@
 - [PCA + Kmeans plot. Ver. 2.](https://observablehq.com/d/4ac9ff775486324f)
 - [PCA + Kmeans plot. Ver. 3.](https://observablehq.com/d/3522ccc96fc9b627)
 
-[Return to Book Companion](../README.md)
+[Return to Book Companion](README.md)
