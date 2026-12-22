@@ -2,7 +2,7 @@
 
 ## Observable Collection
 
-[https://stackblitz.com/orgs/custom/katherinemossdeveloper/collections/chapter-11-imagegallery)
+[Open the chapter collection](https://stackblitz.com/orgs/custom/katherinemossdeveloper/collections/chapter-11-imagegallery)
 
 ## Interactive Code Examples
 
