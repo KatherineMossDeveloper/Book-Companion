@@ -1,4 +1,4 @@
-# Chapter 6 Force Directed Graph
+# Chapter 7 Force Directed Graph
 
 ## Observable Collection
 
