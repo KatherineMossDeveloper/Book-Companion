@@ -1,5 +1,5 @@
 
-# Chapter 4 Entropy
+# Chapter 5 Entropy
 
 ## Observable Collection
 
