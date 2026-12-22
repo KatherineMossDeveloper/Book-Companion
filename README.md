@@ -1,5 +1,5 @@
 # Book-Companion
-Interactive code examples and demonstrations of React.js, Next.js and Python in StackBlitz and D3.js in ObservableHQ.  
+Interactive code examples and demonstrations of D3.js in ObservableHQ and React.js, Next.js and Python in StackBlitz.  
 
 
 ## D3.js Educational Examples
