@@ -1,4 +1,4 @@
-# Chapter 7 Parallel Coordinates Plot 
+# Chapter 8 Parallel Coordinates Plot 
 
 ## Observable Collection
 
