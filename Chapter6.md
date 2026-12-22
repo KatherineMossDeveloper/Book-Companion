@@ -1,4 +1,4 @@
-# Chapter 5 Histogram 
+# Chapter 6 Histogram 
 
 ## Observable Collection
 
