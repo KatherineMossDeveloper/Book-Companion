@@ -7,6 +7,6 @@
 
 ## Interactive Code Examples
 
-- [CAM image accordion. Ver. 1.](https://stackblitz.com/orgs/custom/katherinemossdeveloper/collections/chapter-9-cam-accordion)
+- [CAM image accordion. Ver. 1.](https://stackblitz.com/edit/stackblitz-starters-2tr27xma?file=package.json)
 
 [Return to Book Companion](README.md)
