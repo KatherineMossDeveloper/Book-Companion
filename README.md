@@ -1,7 +1,7 @@
 [![Live Demo](https://img.shields.io/badge/View%20Live-Midnight%20Train-black?logo=vercel)](https://midnight-train-explorer.vercel.app/)
+[![D3.js](https://img.shields.io/badge/D3.js-F9A03C?logo=d3.js)]
 [![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js)]
 [![React](https://img.shields.io/badge/React-20232A?logo=react)]
-[![D3.js](https://img.shields.io/badge/D3.js-F9A03C?logo=d3.js)]
 ![MIT License](https://img.shields.io/badge/License-MIT-green)
 
 # Book-Companion
