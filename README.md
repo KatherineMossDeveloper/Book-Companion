@@ -5,7 +5,8 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-green)
 
 # Book-Companion
-Interactive code examples and demonstrations of D3.js in ObservableHQ and React.js, Next.js and Python in StackBlitz.  
+Interactive code examples and demonstrations of D3.js on ObservableHQ 
+and React.js, Next.js on StackBlitz.  
 
 
 ## D3.js code examples on ObservableHQ
