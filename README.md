@@ -16,6 +16,6 @@ Interactive code examples and demonstrations of D3.js in ObservableHQ and React.
 - [Chapter 8:  D3.js on ObservableHQ](Chapter8.md)
 
 ## React.js, Next.js Educational Examples
-- [Chapter 9:  D3.js on ObservableHQ](Chapter9.md)
-- [Chapter 10:  D3.js on ObservableHQ](Chapter_10.md)
-- [Chapter 11:  D3.js on ObservableHQ](Chapter_11.md)
+- [Chapter 9:  React.js, Next.js on ObservableHQ](Chapter9.md)
+- [Chapter 10:  React.js, Next.js on ObservableHQ](Chapter_10.md)
+- [Chapter 11:  React.js, Next.js on ObservableHQ](Chapter_11.md)
